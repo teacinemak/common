@@ -1,6 +1,6 @@
 {
   "name": "@teacinemak/common",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Core shared components for TeaCinemak microservice ecosystem",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -19,5 +19,11 @@
     "@types/node": "^26.6.6",
     "prettier": "^3.10.0",
     "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@nestjs/common": "^12.6.0",
+    "@nestjs/config": "^12.1.1",
+    "@nestjs/microservices": "^12.6.0",
+    "@teacinemak/contracts": "^1.1.5"
   }
 }
