@@ -2,6 +2,9 @@
   "name": "@teacinemak/common",
   "version": "1.1.0",
   "description": "Core shared components for TeaCinemak microservice ecosystem",
+  "engines": {
+    "node": ">=22"
+  },
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "files": [
