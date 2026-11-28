@@ -150,10 +150,10 @@
   resolved "https://registry.yarnpkg.com/@standard-schema/spec/-/spec-1.1.0.tgz#a79b55dbaf8604812f52d140b2c9ab41bc150bb8"
   integrity sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==
 
-"@teacinemak/contracts@^1.1.5":
-  version "1.1.5"
-  resolved "https://registry.yarnpkg.com/@teacinemak/contracts/-/contracts-1.1.5.tgz#8348927d6218c350ed6792d995f55bcebb200053"
-  integrity sha512-OOXNmXgbmLXeeriwIcW1l1ne7gQCbJ8Y1ls/qIKc15E7O2kOVDdopwLlxCb3/ge6s1rnvViEvnGfECZNFvIkAQ==
+"@teacinemak/contracts@^1.1.13":
+  version "1.1.13"
+  resolved "https://registry.yarnpkg.com/@teacinemak/contracts/-/contracts-1.1.13.tgz#e0077d9b2e3fa1b66306416cd039714e16371fbc"
+  integrity sha512-ZR6QhrIkpHc8PKD2XRCHjosVK+e/ZBkFiDxJooPdF3dYtrfqf918vTJilOFUBzsRzN/R/MkMigEyh5dz4UJrOQ==
   dependencies:
     "@nestjs/microservices" "^12.4.0"
     rxjs "^7.8.2"

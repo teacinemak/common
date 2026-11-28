@@ -1,6 +1,6 @@
 {
   "name": "@teacinemak/common",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Core shared components for TeaCinemak microservice ecosystem",
   "engines": {
     "node": ">=22"
@@ -27,6 +27,6 @@
     "@nestjs/common": "^12.6.0",
     "@nestjs/config": "^12.1.1",
     "@nestjs/microservices": "^12.6.0",
-    "@teacinemak/contracts": "^1.1.5"
+    "@teacinemak/contracts": "^1.1.13"
   }
 }
