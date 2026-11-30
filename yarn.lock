@@ -137,7 +137,15 @@
     dotenv-expand "13.0.0"
     es-toolkit "1.53.1"
 
-"@nestjs/microservices@^12.4.0", "@nestjs/microservices@^12.6.0":
+"@nestjs/microservices@^12.4.0":
+  version "12.6.3"
+  resolved "https://registry.yarnpkg.com/@nestjs/microservices/-/microservices-12.6.3.tgz#3bd2e09359ee6eb9a14edacbbb512740244a1510"
+  integrity sha512-UU+frzXT5/BZJ5WK5XsxyvPFxa5AdzOxdr6yda6VyPRcytu1tCSho1bo9wTnTPxvdg0dklgxC9IYkQhYpwmcgg==
+  dependencies:
+    iterare "1.2.1"
+    tslib "2.9.1"
+
+"@nestjs/microservices@^12.6.0":
   version "12.6.0"
   resolved "https://registry.yarnpkg.com/@nestjs/microservices/-/microservices-12.6.0.tgz#76b738ad11698c5017eaa0662a043a502081d5e4"
   integrity sha512-3JvcnCyDp+QpI/GoVNT34/6hcJn3mYEHIPUWoXHvGJEDXqgzKi/so8kAuxs46hBuQiH4T7FCkiTmCM9r+hSgug==
@@ -151,9 +159,9 @@
   integrity sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==
 
 "@teacinemak/contracts@^1.1.13":
-  version "1.1.13"
-  resolved "https://registry.yarnpkg.com/@teacinemak/contracts/-/contracts-1.1.13.tgz#e0077d9b2e3fa1b66306416cd039714e16371fbc"
-  integrity sha512-ZR6QhrIkpHc8PKD2XRCHjosVK+e/ZBkFiDxJooPdF3dYtrfqf918vTJilOFUBzsRzN/R/MkMigEyh5dz4UJrOQ==
+  version "1.2.1"
+  resolved "https://registry.yarnpkg.com/@teacinemak/contracts/-/contracts-1.2.1.tgz#5d4216ad64c9106db3bb3eaccd523788b71713af"
+  integrity sha512-O+ScjOwTcQk/wP/DpaVUZPHw6LqGXyIneDaNEkclagHrNVPhbuC+HOeuqoy8/Ty47VEEB86xw0Nv6C68hlgV5w==
   dependencies:
     "@nestjs/microservices" "^12.4.0"
     rxjs "^7.8.2"
@@ -476,9 +484,9 @@ ts-proto-descriptors@2.1.0:
     "@bufbuild/protobuf" "^2.0.0"
 
 ts-proto@^2.18.4:
-  version "2.23.8"
-  resolved "https://registry.yarnpkg.com/ts-proto/-/ts-proto-2.23.8.tgz#9b22ae6f6c4cce437c54f60972bc01a2f74984a9"
-  integrity sha512-I/d43wo+RGlJMpwsGv+AcRr9/TGaWFBMx9IqJVKHZ6LpiyC1NDaI0XJpWT6sg6bSJPXN1JS+rukMTrap063clg==
+  version "2.23.9"
+  resolved "https://registry.yarnpkg.com/ts-proto/-/ts-proto-2.23.9.tgz#748e677b39325dc0a849dea2cb9b4bb6d2c3fac9"
+  integrity sha512-6oHtCJ4LsQb2NIxDmX3TGtfZty/RH7Bcc806e0pa2gQMoaU7s4um1M6N1PSJGK4PCJvPYe2l2mzGQdCbiVeFsQ==
   dependencies:
     "@bufbuild/protobuf" "^2.14.1"
     case-anything "^2.1.13"
