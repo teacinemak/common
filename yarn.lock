@@ -159,9 +159,9 @@
   integrity sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==
 
 "@teacinemak/contracts@^1.1.13":
-  version "1.2.3"
-  resolved "https://registry.yarnpkg.com/@teacinemak/contracts/-/contracts-1.2.3.tgz#528acb899cba2fb4c442d903f278332944653ba1"
-  integrity sha512-zSnDZCwXHZd+mbMPDI/vBxol4IfrifAVL9pMI6wQ/lH+b1wtiU1qggG/lLmmQSFtEW5rFhpWMadZCSHLD/AHjQ==
+  version "1.3.0"
+  resolved "https://registry.yarnpkg.com/@teacinemak/contracts/-/contracts-1.3.0.tgz#e23b5f82fccd9dc299bfec51db850db8f7f1dd68"
+  integrity sha512-xYPLeAnXdbienZHRFMl8eLnMBl0k3tuocmJ/gQOCH+e1vfXnJca+UGIC3OGEe8XGWiTs3/gdEjcIcQvGP4SVOQ==
   dependencies:
     "@nestjs/microservices" "^12.4.0"
     rxjs "^7.8.2"
