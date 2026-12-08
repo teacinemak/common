@@ -159,9 +159,9 @@
   integrity sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==
 
 "@teacinemak/contracts@^1.1.13":
-  version "1.4.1"
-  resolved "https://registry.yarnpkg.com/@teacinemak/contracts/-/contracts-1.4.1.tgz#b14fea03b485c30d77c2be3ab2a29f803b193a89"
-  integrity sha512-9dL8iI9peqrQYyxzv3WD32rDSyMYMAyEEeSX1yTCp0+L5SpibpfIJjZVfjuCbTGfnU705lisFG03o8GMwcq4Qw==
+  version "1.5.0"
+  resolved "https://registry.yarnpkg.com/@teacinemak/contracts/-/contracts-1.5.0.tgz#1e4e88c34d84d253f12a5695dc3e01ba7a50583d"
+  integrity sha512-gx1o1IU2KcljxeN8USqVcDlL6CMYGs/j2yc7Myfl2rf1gdpCAmJQBgVyUHHPzDIMpRJyQrbgGlo9LVgncQg0oA==
   dependencies:
     "@nestjs/microservices" "^12.4.0"
     rxjs "^7.8.2"
@@ -484,9 +484,9 @@ ts-proto-descriptors@2.1.0:
     "@bufbuild/protobuf" "^2.0.0"
 
 ts-proto@^2.18.4:
-  version "2.23.13"
-  resolved "https://registry.yarnpkg.com/ts-proto/-/ts-proto-2.23.13.tgz#a60f6c709ccf479751899c3ae7c34428efa03109"
-  integrity sha512-73mb0xGc0rEMVr1GhwKwYSm2cdh4SnPqKYu1+CXQFqORmHzICKqcZIsSxx6KJgoTZ1JInAsbavhF6Crj2KanOQ==
+  version "2.24.3"
+  resolved "https://registry.yarnpkg.com/ts-proto/-/ts-proto-2.24.3.tgz#98f25bcdc651461d2d695a633ce72d5dda7ae971"
+  integrity sha512-6o7YT2zXVC87lKKwJi0LtaSCQlmuUAkZmyJhBgw1ugWrBSSIWAzIZ9C3sQSv4jEnmSzY6G+UMJAzq1cxXovAxA==
   dependencies:
     "@bufbuild/protobuf" "^2.14.1"
     case-anything "^2.1.13"

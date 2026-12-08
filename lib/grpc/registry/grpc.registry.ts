@@ -58,7 +58,7 @@ export const GRPC_CLIENTS = {
 	},
 	REFUND_PACKAGE: {
 		package: 'refund.v1',
-		protoPath: PROTO_PATHS.PAYMENT,
+		protoPath: PROTO_PATHS.REFUND,
 		env: 'PAYMENT_GRPC_URL',
 	},
 } as const
